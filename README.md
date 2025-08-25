@@ -12,10 +12,12 @@ This calculator has a user intyerface that was carefully design and customized b
   - 00 and 0 to 9.
 
 // Technologies used.
+
 The technologies used in the development of this simple calculator are;
 ^. HTML
 ^. Tailwindcss
 ^. JavaScript
+
 HTML - This stands for Hypertext Markup Language. It is uses a markup system composed of elements which displays specific
 content. Being a markup language, HTML tags provide semantic meaning to the content of a page. HTML can be liken to the
 skeletal structure of a building.
@@ -26,3 +28,4 @@ codes.
 
 JavaScript - JavaScript is used to make our web pages functional, responsive and interactive. On like other high-level
 programming languages, Javascript is used to create dynamic content on basically all web pages.
+
