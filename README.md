@@ -1,7 +1,9 @@
 // Simple Calculator.
+
 This is a simple and user-friendly calculator application designed and built to carryout basic arithmetic operations.
 
 // Functionalities of the calculator.
+
 This calculator has a user intyerface that was carefully design and customized by me to include the following features;
 ^. The body with a black background.
 ^. An input display with a white background.
@@ -28,4 +30,5 @@ codes.
 
 JavaScript - JavaScript is used to make our web pages functional, responsive and interactive. On like other high-level
 programming languages, Javascript is used to create dynamic content on basically all web pages.
+
 
